@@ -1,0 +1,1 @@
+export const formatPrice = (amount) => (amount === 0 ? "Free" : `₹${amount.toLocaleString("en-IN")}`);

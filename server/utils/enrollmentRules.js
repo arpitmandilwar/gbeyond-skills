@@ -1,0 +1,1 @@
+export const ENROLLMENT_STATUSES = ["active", "completed", "cancelled"];

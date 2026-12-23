@@ -1,0 +1,1 @@
+export const degreeOptions = ["B.Tech", "BCA", "MCA", "BBA", "B.Com", "BA", "B.Sc", "Other"];
